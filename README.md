@@ -2,6 +2,8 @@
 
 Plan a long-distance hike (for example the Országos Kéktúra) as daily stages on an open hiking map.
 
+![Trail planner](docs/images/example.png)
+
 ## Run it
 
 ```bash
