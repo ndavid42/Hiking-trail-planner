@@ -56,3 +56,7 @@ Export the route as GPX from [hiking.waymarkedtrails.org](https://hiking.waymark
 - `src/lib/gpx.js` GPX parsing, thinning to 25 m spacing, elevation smoothing
 - `src/lib/overpass.js` POI queries
 - `src/components/` map (Leaflet), elevation profile (SVG), stage table
+
+---
+
+*Built with the help of Claude (Anthropic)*
